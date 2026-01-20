@@ -1,0 +1,3 @@
+source_id,source_name,item_id,title,summary,url,published_at,location,category,tags,data_type,fetched_at
+"dallas_open_data","Dallas Open Data - Search","abcd-1234","Child Poverty by Census Tract","Example dataset title from open data search","https://www.dallasopendata.com/","2024-01-15T00:00:00Z","Dallas, TX","poverty","","dataset","2024-01-20T00:00:00Z"
+"dallas_open_data","Dallas Open Data - Search","efgh-5678","Housing Code Violations","Example dataset title from open data search","https://www.dallasopendata.com/","2024-01-15T00:00:00Z","Dallas, TX","housing","","dataset","2024-01-20T00:00:00Z"

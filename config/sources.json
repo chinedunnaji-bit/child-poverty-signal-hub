@@ -1,0 +1,321 @@
+{
+  "sources": [
+    {
+      "id": "dallas_open_data",
+      "name": "Dallas Open Data - Search",
+      "type": "socrata_search",
+      "base_url": "https://www.dallasopendata.com/api/search/views.json",
+      "category": "open_data",
+      "keywords": [
+        "child",
+        "poverty",
+        "housing",
+        "school",
+        "food",
+        "health",
+        "eviction"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "texas_hhs_news",
+      "name": "Texas HHS News (RSS)",
+      "type": "rss",
+      "feed_url": "https://www.hhs.texas.gov/news/rss.xml",
+      "category": "policy",
+      "location": "Texas",
+      "enabled": true
+    },
+    {
+      "id": "dallas_isd_news_rss",
+      "name": "Dallas ISD News (RSS)",
+      "type": "rss",
+      "feed_url": "https://www.dallasisd.org/site/rss.aspx?domainid=1",
+      "category": "schools",
+      "location": "Dallas, TX",
+      "enabled": true
+    },
+    {
+      "id": "dallas_isd_news_page",
+      "name": "Dallas ISD News (HTML)",
+      "type": "news_links",
+      "url": "https://www.dallasisd.org/news",
+      "category": "schools",
+      "location": "Dallas, TX",
+      "same_domain_only": true,
+      "include_patterns": ["news", "press", "release", "announcement"],
+      "exclude_patterns": [
+        "strategic-media-relations",
+        "communication-services",
+        "news-submission-form",
+        "facebook.com",
+        "twitter.com",
+        "x.com",
+        "instagram.com",
+        "youtube.com",
+        "flickr.com"
+      ],
+      "exclude_urls": ["https://www.dallasisd.org/news"],
+      "path_prefixes": ["/news"],
+      "max_items": 25,
+      "enabled": false
+    },
+    {
+      "id": "dallas_isd_news_headless",
+      "name": "Dallas ISD News (Headless)",
+      "type": "dallas_isd_headless",
+      "url": "https://www.dallasisd.org/news",
+      "category": "schools",
+      "location": "Dallas, TX",
+      "exclude_patterns": [
+        "strategic-media-relations",
+        "communication-services",
+        "news-submission-form"
+      ],
+      "max_items": 20,
+      "enabled": true
+    },
+    {
+      "id": "dallas_isd",
+      "name": "Dallas ISD",
+      "type": "site_monitor",
+      "url": "https://www.dallasisd.org/",
+      "category": "schools",
+      "location": "Dallas, TX",
+      "enabled": true
+    },
+    {
+      "id": "texas_education_agency",
+      "name": "Texas Education Agency",
+      "type": "site_monitor",
+      "url": "https://tea.texas.gov/",
+      "category": "policy",
+      "location": "Texas",
+      "enabled": true
+    },
+    {
+      "id": "dallas_housing_authority",
+      "name": "Dallas Housing Authority",
+      "type": "site_monitor",
+      "url": "https://dhantx.com",
+      "category": "housing",
+      "location": "Dallas, TX",
+      "enabled": true
+    },
+    {
+      "id": "dallas_city_council",
+      "name": "Dallas City Council",
+      "type": "site_monitor",
+      "url": "https://dallascityhall.com/government/Pages/City-Council.aspx",
+      "category": "policy",
+      "location": "Dallas, TX",
+      "enabled": true
+    },
+    {
+      "id": "dallas_city_council_agendas",
+      "name": "Dallas City Council Agendas & Minutes",
+      "type": "html_links",
+      "url": "https://dallascityhall.com/Pages/City-Council.aspx",
+      "category": "policy",
+      "location": "Dallas, TX",
+      "same_domain_only": true,
+      "include_patterns": ["agenda", "minutes", "council", ".pdf"],
+      "max_items": 30,
+      "enabled": true
+    },
+    {
+      "id": "dallas_housing_news",
+      "name": "Dallas Housing Authority News",
+      "type": "news_links",
+      "url": "https://dhantx.com",
+      "category": "housing",
+      "location": "Dallas, TX",
+      "same_domain_only": true,
+      "include_patterns": ["news", "press", "release", "update", "announcement"],
+      "exclude_patterns": [
+        "privacy",
+        "terms",
+        "contact",
+        "careers",
+        "helpful-articles",
+        "residents",
+        "hcv",
+        "housing-choice-voucher"
+      ],
+      "exclude_urls": ["https://dhantx.com", "https://dhantx.com/"],
+      "path_prefixes": ["/newsroom", "/whats-happening-at-dha", "/category"],
+      "enrich": true,
+      "max_enrich": 6,
+      "max_items": 30,
+      "enabled": true
+    },
+    {
+      "id": "dallas_county_commissioners_agendas",
+      "name": "Dallas County Commissioners Court Agendas",
+      "type": "html_links",
+      "url": "https://dallascounty.civicweb.net/Portal/MeetingInformation.aspx",
+      "category": "policy",
+      "location": "Dallas County, TX",
+      "same_domain_only": true,
+      "include_patterns": ["agenda", "minutes", ".pdf"],
+      "max_items": 30,
+      "enabled": true
+    },
+    {
+      "id": "dallas_county_open_data",
+      "name": "Dallas County Open Data / GIS",
+      "type": "site_monitor",
+      "url": "https://www.dallascounty.org/",
+      "category": "open_data",
+      "location": "Dallas County, TX",
+      "enabled": true
+    },
+    {
+      "id": "texas_211",
+      "name": "211 Texas",
+      "type": "site_monitor",
+      "url": "https://www.211texas.org/",
+      "category": "resources",
+      "location": "Texas",
+      "enabled": true
+    },
+    {
+      "id": "texas_211_search",
+      "name": "211 Texas Search (HTML)",
+      "type": "html_links",
+      "url": "https://www.211texas.org/",
+      "category": "resources",
+      "location": "Texas",
+      "same_domain_only": true,
+      "include_patterns": ["guided_search", "search", "get-started"],
+      "exclude_patterns": ["terms-of-service", "site-map", "contact", "about", "covid", "disaster"],
+      "max_items": 25,
+      "enabled": true
+    },
+    {
+      "id": "north_texas_food_bank",
+      "name": "North Texas Food Bank",
+      "type": "site_monitor",
+      "url": "https://ntfb.org/",
+      "category": "food",
+      "location": "North Texas",
+      "enabled": true
+    },
+    {
+      "id": "north_texas_food_bank_finder",
+      "name": "North Texas Food Bank Find Food",
+      "type": "ntfb_food_assistance",
+      "url": "https://ntfb.org/get-help/",
+      "category": "food",
+      "location": "North Texas",
+      "title": "North Texas Food Bank Food Assistance",
+      "summary": "Food assistance entry point for pantry and mobile distributions.",
+      "tags": "food_assistance",
+      "enabled": true
+    },
+    {
+      "id": "north_texas_food_bank_mobile_pantry",
+      "name": "North Texas Food Bank Mobile Pantry",
+      "type": "ntfb_food_assistance",
+      "url": "https://ntfb.org/food-assistance/mobile-pantry/",
+      "category": "food",
+      "location": "North Texas",
+      "title": "Mobile Distribution Schedule",
+      "summary": "Mobile pantry distribution schedule and resources.",
+      "tags": "mobile_pantry",
+      "enabled": true
+    },
+    {
+      "id": "north_texas_food_bank_pantry_finder",
+      "name": "North Texas Food Bank Pantry Finder",
+      "type": "ntfb_food_assistance",
+      "url": "https://ntfb.org/food-assistance/find-a-food-pantry/",
+      "category": "food",
+      "location": "North Texas",
+      "title": "Find a Food Pantry",
+      "summary": "Pantry finder and food assistance resources.",
+      "tags": "food_pantry",
+      "enabled": true
+    },
+    {
+      "id": "texas_hhs_policies",
+      "name": "Texas HHS Policy Updates",
+      "type": "news_links",
+      "url": "https://www.hhs.texas.gov/regulations/policies-rules",
+      "category": "policy",
+      "location": "Texas",
+      "same_domain_only": true,
+      "include_patterns": ["policy", "policies", "rules", "guidance"],
+      "exclude_urls": ["https://www.hhs.texas.gov/regulations/policies-rules"],
+      "path_prefixes": ["/regulations/policies-rules"],
+      "max_items": 25,
+      "enabled": true
+    },
+    {
+      "id": "texas_hhs_news_page",
+      "name": "Texas HHS News (HTML)",
+      "type": "news_links",
+      "url": "https://www.hhs.texas.gov/newsroom",
+      "category": "policy",
+      "location": "Texas",
+      "same_domain_only": true,
+      "include_patterns": ["news", "release", "update"],
+      "path_prefixes": ["/news/"],
+      "enrich": true,
+      "max_enrich": 8,
+      "max_items": 25,
+      "enabled": true
+    },
+    {
+      "id": "texas_hhs_regulations_search",
+      "name": "Texas HHS Regulations Search",
+      "type": "news_links",
+      "url": "https://www.hhs.texas.gov/search-regulations",
+      "category": "policy",
+      "location": "Texas",
+      "same_domain_only": true,
+      "include_patterns": ["regulation", "rule", "chapter", "search"],
+      "exclude_urls": [
+        "https://www.hhs.texas.gov/search-regulations",
+        "https://www.hhs.texas.gov/search-regulations?page=0",
+        "https://www.hhs.texas.gov/search-regulations?page=1"
+      ],
+      "path_prefixes": ["/search-regulations"],
+      "max_items": 25,
+      "enabled": true
+    },
+    {
+      "id": "texas_education_news",
+      "name": "TEA News Releases",
+      "type": "news_links",
+      "url": "https://tea.texas.gov/about-tea/news-and-multimedia/tea-news-releases",
+      "category": "policy",
+      "location": "Texas",
+      "same_domain_only": true,
+      "include_patterns": ["news", "release"],
+      "path_prefixes": ["/about-tea/news-and-multimedia/news-releases"],
+      "enrich": true,
+      "max_enrich": 8,
+      "max_items": 25,
+      "enabled": true
+    },
+    {
+      "id": "findhelp",
+      "name": "findhelp.org",
+      "type": "site_monitor",
+      "url": "https://www.findhelp.org/",
+      "category": "resources",
+      "location": "United States",
+      "enabled": false
+    },
+    {
+      "id": "texas_rising_star",
+      "name": "Texas Rising Star",
+      "type": "site_monitor",
+      "url": "https://texasrisingstar.org/",
+      "category": "childcare",
+      "location": "Texas",
+      "enabled": true
+    }
+  ]
+}
